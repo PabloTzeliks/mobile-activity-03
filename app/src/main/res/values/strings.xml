@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Controle Produção</string>
+    <string name="maquina">Nome da máquina</string>
+    <string name="produzidas">Quantidade produzida</string>
+    <string name="rejeitadas">Quantidade rejeitada</string>
+    <string name="turno">Turno de produção</string>
+    <string name="gerar_relatorio">Gerar Relatório</string>
+    <string name="novo_registro">Novo Registro</string>
+    <string name="lbl_maquina">Máquina: %1$s</string>
+    <string name="lbl_produzidas">Produzidas: %1$s</string>
+    <string name="lbl_rejeitadas">Rejeitadas: %1$s</string>
+    <string name="lbl_aprovadas">Aprovadas: %1$s</string>
+    <string name="lbl_percentual">Percentual de rejeição: %1$.2f%%</string>
+    <string name="lbl_situacao">Situação: %1$s</string>
+</resources>
